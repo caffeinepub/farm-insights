@@ -1,0 +1,60 @@
+{
+  "kind": "build_request",
+  "title": "Add About Me section with personal details",
+  "projectName": "Farm Insights",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a new About Me page in the frontend that displays personal information: Name (Mukul), Class (9th), School Name (Bhaila Inter College), Father's Name (Aklesh Kumar), Village Name (Beoband Kurdi)",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-7"
+        ],
+        "quotes": [
+          "about me section jarur add kare hai",
+          "1.name -mukul 2.class-9th 3.school name.-bhaila inter college 4.f. Name-aklesh Kumar 5.village name -beoband kurdi bas"
+        ]
+      },
+      "acceptanceCriteria": [
+        "About Me page is accessible from the main navigation menu",
+        "Page displays all five personal details clearly: Name, Class, School Name, Father's Name, and Village Name",
+        "Layout is clean and follows the existing agricultural theme design",
+        "Page is responsive and works on mobile devices"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Add an 'About Me' link to the navigation menu in the Layout component that routes to the new About Me page",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-7"
+        ],
+        "quotes": [
+          "about me section jarur add kare hai"
+        ]
+      },
+      "acceptanceCriteria": [
+        "About Me link appears in the header navigation alongside Profit, Forecast, Academy, and Admin links",
+        "Link is styled consistently with other navigation items",
+        "Clicking the link navigates to the About Me page"
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify the backend - this is a frontend-only feature",
+    "Maintain consistency with the existing agricultural theme and design tokens",
+    "Follow the existing routing pattern used in App.tsx"
+  ],
+  "nonGoals": [
+    "Making the About Me information editable by users",
+    "Storing About Me data in the backend",
+    "Adding authentication requirements to view the About Me page"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-new-about-me-page-in-the-frontend-that-displays-personal-information-name-mukul-class-9th-school-name-bhaila-inter-college-father-s-name-aklesh-kumar-village-name-beoband-kurdi",
+      "featureTitle": "Create a new About Me page in the frontend that displays personal information: Name (Mukul), Class (9th), School Name (Bhaila Inter College), Father's Name (Aklesh Kumar), Village Name (Beoband Kurdi)",
+      "files": [
+        "frontend/src/pages/AboutMe.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-an-about-me-link-to-the-navigation-menu-in-the-layout-component-that-routes-to-the-new-about-me-page",
+      "featureTitle": "Add an 'About Me' link to the navigation menu in the Layout component that routes to the new About Me page",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Layout.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "frontend/src/index.css": "Global styles with agricultural theme using OKLCH colors (earth greens, soil browns, natural tones) for light and dark modes, plus data display typography utilities.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with agricultural color palette, custom fonts (Inter, Poppins), and design tokens for the farm insights theme.",
+  "frontend/src/App.tsx": "Main application component with TanStack Router setup, theme provider, and routes for profit prediction, price forecast, academy, about me, and admin panel.",
+  "frontend/src/components/Layout.tsx": "Main layout wrapper with header navigation including About Me link, farm branding, login button, protected route wrapper, and footer with attribution.",
+  "frontend/src/components/LoginButton.tsx": "Internet Identity login/logout button component with loading states and query cache clearing on logout.",
+  "frontend/src/components/ProfileSetupModal.tsx": "Modal dialog for first-time user profile setup collecting name, farm location, and primary crops with proper loading state handling.",
+  "frontend/src/components/ProtectedRoute.tsx": "Route guard component that requires Internet Identity authentication and shows login screen for unauthenticated users.",
+  "frontend/src/components/AccessDeniedScreen.tsx": "Access denied screen displayed when non-admin users attempt to access admin-only pages.",
+  "frontend/src/components/AdminGuard.tsx": "Admin-only route guard that checks caller admin status and shows access denied screen for non-admins.",
+  "frontend/src/pages/ProfitPrediction.tsx": "Profit prediction page with hero banner, farm input form, and result display in a two-column layout.",
+  "frontend/src/components/ProfitPredictionForm.tsx": "Form component for entering crop details (type, area, costs, yield, price) with validation and backend submission.",
+  "frontend/src/components/ProfitResultDisplay.tsx": "Result display component showing profit/loss status with icon, profit margin, revenue, and adjusted yield metrics.",
+  "frontend/src/pages/PriceForecast.tsx": "Price forecast page displaying market forecasts for vegetables with 2-3 week price trend predictions.",
+  "frontend/src/components/ForecastCard.tsx": "Card component displaying individual crop price forecast with trend direction indicator and badge.",
+  "frontend/src/pages/AdminPanel.tsx": "Admin dashboard with statistics cards and forecast management interface, protected by admin guard.",
+  "frontend/src/components/AdminForecastManager.tsx": "Admin component for adding new market forecasts and viewing/clearing existing forecasts with table display.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for all backend operations including user profiles, profit predictions, market forecasts, admin functions, and academy sections.",
+  "frontend/src/pages/Academy.tsx": "Academy page component displaying educational farming modules with hero banner, loading states, and card-based grid layout for content sections fetched from backend.",
+  "frontend/src/pages/AboutMe.tsx": "About Me page displaying personal information (name, class, school, father's name, village) in a card-based layout with icons and responsive design following the agricultural theme."
+}

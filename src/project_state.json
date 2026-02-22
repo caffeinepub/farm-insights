@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Farm profit and price forecast website with About Me section",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-new-about-me-page-in-the-frontend-that-displays-personal-information-name-mukul-class-9th-school-name-bhaila-inter-college-father-s-name-aklesh-kumar-village-name-beoband-kurdi",
+      "title": "Create a new About Me page in the frontend that displays personal information: Name (Mukul), Class (9th), School Name (Bhaila Inter College), Father's Name (Aklesh Kumar), Village Name (Beoband Kurdi)",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-an-about-me-link-to-the-navigation-menu-in-the-layout-component-that-routes-to-the-new-about-me-page",
+      "title": "Add an 'About Me' link to the navigation menu in the Layout component that routes to the new About Me page",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Add About Me section with personal details (name: Mukul, class: 9th, school: Bhaila Inter College, father's name: Aklesh Kumar, village: Beoband Kurdi)",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "projectName": "Farm Insights",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

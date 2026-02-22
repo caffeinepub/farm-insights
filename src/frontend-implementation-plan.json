@@ -1,0 +1,45 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Add About Me section with personal details",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Create a new About Me page displaying personal information (Name: Mukul, Class: 9th, School: Bhaila Inter College, Father's Name: Aklesh Kumar, Village: Beoband Kurdi)",
+      "acceptanceCriteria": [
+        "About Me page is accessible from the main navigation menu",
+        "Page displays all five personal details clearly: Name, Class, School Name, Father's Name, and Village Name",
+        "Layout is clean and follows the existing agricultural theme design",
+        "Page is responsive and works on mobile devices"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/AboutMe.tsx",
+          "operation": "create",
+          "description": "Create About Me page component that displays the personal information in a clean, card-based layout consistent with the agricultural theme. Include all five details: Name (Mukul), Class (9th), School Name (Bhaila Inter College), Father's Name (Aklesh Kumar), Village Name (Beoband Kurdi). Use responsive design with proper spacing and the existing color tokens from the theme."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Add 'About Me' navigation link to the Layout component header menu",
+      "acceptanceCriteria": [
+        "About Me link appears in the header navigation alongside Profit, Forecast, Academy, and Admin links",
+        "Link is styled consistently with other navigation items",
+        "Clicking the link navigates to the About Me page"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Layout.tsx",
+          "operation": "modify",
+          "description": "Add 'About Me' navigation link to the header menu alongside existing links (Profit, Forecast, Academy, Admin). Ensure consistent styling with other nav items and proper routing to /about path."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Register the /about route in the TanStack Router configuration to render the AboutMe page component. Follow the existing routing pattern used for other pages (profit, forecast, academy, admin)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.5rem;
+        /* Agricultural theme - Light mode */
+        --background: 0.98 0.01 120;
+        --foreground: 0.25 0.02 140;
+        --card: 1 0 0;
+        --card-foreground: 0.25 0.02 140;
+        --popover: 1 0 0;
+        --popover-foreground: 0.25 0.02 140;
+        /* Earth green primary */
+        --primary: 0.45 0.12 145;
+        --primary-foreground: 0.98 0.01 120;
+        /* Warm soil brown secondary */
+        --secondary: 0.55 0.08 65;
+        --secondary-foreground: 0.98 0.01 120;
+        --muted: 0.94 0.01 120;
+        --muted-foreground: 0.50 0.02 140;
+        --accent: 0.88 0.05 85;
+        --accent-foreground: 0.25 0.02 140;
+        /* Success green for profit */
+        --success: 0.55 0.15 150;
+        --success-foreground: 0.98 0.01 120;
+        /* Warning for caution */
+        --warning: 0.70 0.15 75;
+        --warning-foreground: 0.25 0.02 140;
+        /* Destructive red for loss */
+        --destructive: 0.55 0.20 25;
+        --destructive-foreground: 0.98 0.01 120;
+        --border: 0.88 0.02 120;
+        --input: 0.88 0.02 120;
+        --ring: 0.45 0.12 145;
+        --chart-1: 0.55 0.15 150;
+        --chart-2: 0.70 0.15 75;
+        --chart-3: 0.55 0.20 25;
+        --chart-4: 0.45 0.12 145;
+        --chart-5: 0.55 0.08 65;
+    }
+
+    .dark {
+        /* Agricultural theme - Dark mode */
+        --background: 0.18 0.02 140;
+        --foreground: 0.95 0.01 120;
+        --card: 0.22 0.02 140;
+        --card-foreground: 0.95 0.01 120;
+        --popover: 0.20 0.02 140;
+        --popover-foreground: 0.95 0.01 120;
+        /* Lighter earth green for dark mode */
+        --primary: 0.60 0.12 145;
+        --primary-foreground: 0.18 0.02 140;
+        /* Warm brown */
+        --secondary: 0.40 0.08 65;
+        --secondary-foreground: 0.95 0.01 120;
+        --muted: 0.28 0.02 140;
+        --muted-foreground: 0.65 0.02 140;
+        --accent: 0.35 0.05 85;
+        --accent-foreground: 0.95 0.01 120;
+        /* Success green */
+        --success: 0.60 0.15 150;
+        --success-foreground: 0.18 0.02 140;
+        /* Warning */
+        --warning: 0.75 0.15 75;
+        --warning-foreground: 0.18 0.02 140;
+        /* Destructive */
+        --destructive: 0.60 0.20 25;
+        --destructive-foreground: 0.95 0.01 120;
+        --border: 0.30 0.02 140;
+        --input: 0.30 0.02 140;
+        --ring: 0.60 0.12 145;
+        --chart-1: 0.60 0.15 150;
+        --chart-2: 0.75 0.15 75;
+        --chart-3: 0.60 0.20 25;
+        --chart-4: 0.60 0.12 145;
+        --chart-5: 0.40 0.08 65;
+    }
+
+    * {
+        @apply border-border;
+    }
+    
+    body {
+        @apply bg-background text-foreground;
+        font-feature-settings: "rlig" 1, "calt" 1;
+    }
+    
+    /* Data display typography */
+    .data-value {
+        @apply text-2xl font-bold tabular-nums;
+    }
+    
+    .data-label {
+        @apply text-sm font-medium text-muted-foreground uppercase tracking-wide;
+    }
+}
+
